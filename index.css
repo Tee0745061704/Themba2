@@ -1,0 +1,42 @@
+.Calculator{
+  background-color: aqua;
+  
+  background-image: url("img_5_1766753251400.jpg")
+  
+}
+.buttons{
+  display: grid;
+  grid-template-columns: repeat(3, 9fr);
+  grid-gap: 5px
+}
+html{
+  background-color: red;
+  border-radius: 10px;
+  background-image: url("img_5_1766753251400.jpg")
+  
+  
+}
+
+#display{
+  width: 100%;
+  border-radius: 50px;
+  height: 50px;
+  
+  
+  background-color: gray;
+  margin-bottom: 10px;
+  border: 5px solid red;
+}
+.button{
+  padding: 10px;
+  border-radius: 30px;
+  border: 5px solid black;
+  background-image: url("img_4_1766753222673.jpg");
+  cursor: pointer;
+  font-size: 40px;
+  color: red;
+  font-weight: bolder
+}
+.button:hover{
+  background-color: pink
+}
